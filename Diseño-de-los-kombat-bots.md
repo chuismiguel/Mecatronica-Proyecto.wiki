@@ -1,1 +1,2 @@
 Tenemos claro que queremos crear unos robots de comabate, pero como van a ser? que forma van a tener? Para empezar a concretar un poco estas cuestiones, dejamos de lado por un momento el ingeniero que llevamos dentro e intentamos sacar a relucir nuestra cara más artística para plasmar las ideas que nos van surgiendo en forma de boceto. Tras una tarde de dibujar y mucho borrar estos son los bocetos que más nos gustaron de todos los que hicimos:
+![](https://github.com/chuismiguel/Mecatronica-Proyecto/blob/15ef838f7bb034da99103f47cb36843931ec432f/bocetos/boceto_1.png)
