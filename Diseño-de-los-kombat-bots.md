@@ -10,4 +10,4 @@ Tenemos claro que queremos crear unos robots de comabate, pero como van a ser? q
 <a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot5.png" align="top" height="200" width="200"></a>
 <a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot6.png" align="left" height="200" width="200"></a>
 
-De todos los diseños que hicimos Los que más nos gustaron fueron el primer diseño de 
+De todos los diseños que hicimos Los que más nos gustaron fueron el primer diseño y el tercero. Con esto en cuenta nos pusimos manos a la obra y empezamos a realizar unos diseños más profesionales en FreeCad
