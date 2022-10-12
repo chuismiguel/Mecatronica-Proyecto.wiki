@@ -6,6 +6,6 @@ Tenemos claro que queremos crear unos robots de comabate, pero como van a ser? q
 <a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot4.png" align="left" height="200" width="200"></a>
 Luego de estos diseños simples, probamos cosas menos convenvionales
 <a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot5.png" align="bottom" height="200" width="200"></a>
-<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot6.png" align="bottom" height="200" width="200"></a>
+<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot6.png" align="left" height="200" width="200"></a>
 
 
