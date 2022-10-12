@@ -2,13 +2,13 @@ Tenemos claro que queremos crear unos robots de comabate, pero como van a ser? q
 
 <a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot1.png" align="left" height="200" width="200"></a>
 <a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot2.png" align="left" height="200" width="200"></a>
-<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot3.png" align="top" height="200" width="200"></a>
+<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot3.png" align="left" height="200" width="200"></a>
 <a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot4.png" align="left" height="200" width="200"></a>
 
 <!-- This is commented out. -->
 
 <a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot5.png" align="top" height="200" width="200"></a>
-<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot6.png" align="top" height="200" width="200"></a>
+<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot6.png" align="left" height="200" width="200"></a>
 
 <!-- This is commented out. -->
 De todos los diseños que hicimos el primer 
