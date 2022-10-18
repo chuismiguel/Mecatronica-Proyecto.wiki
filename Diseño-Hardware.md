@@ -20,7 +20,7 @@ De la mano con la [batería](https://github.com/chuismiguel/Mecatronica-Proyecto
 ## Batería: BETAFPV 300mAh 2S Lipo
 
 Las baterías que hemos escogido son unas baterías típicas de coche radiocontrol. 
-![image](https://user-images.githubusercontent.com/78983070/196432990-27d24d43-9268-4da6-9f75-539c2bdcc2ee.png)
+![image-removebg-preview (2)](https://user-images.githubusercontent.com/78983070/196434412-7b6837e4-a1b9-4c90-86a2-5db746a74255.png)
 
 ### 2S
 
