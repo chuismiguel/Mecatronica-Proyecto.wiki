@@ -11,10 +11,31 @@ Vamos a ver los diferentes componentes que hemos utilizado para construir los do
 
 Los motores elegidos para los robots son los GA12-N20. Cada robot llevará 2 motores, uno controlando cada rueda. De esta manera, podremos controlar la dirección a la vez que la velocidad:
 
-![image](https://user-images.githubusercontent.com/78983070/196430430-cccc9c24-db90-497d-b16f-890872959a46.png)
+![image-removebg-preview](https://user-images.githubusercontent.com/78983070/196433690-08c3cab2-aa81-442e-974b-c6eb98033e3a.png)
 
 ### Par y voltaje elegidos.
 
-De la mano con la [batería]()que hemos utilizado
+De la mano con la [batería](https://github.com/chuismiguel/Mecatronica-Proyecto/wiki/Dise%C3%B1o-Hardware#bater%C3%ADa) que hemos utilizado, hemos elegido la versión de 6V. Para tener un buen par y poder mover el robot a velocidades decentes, hemos elegido la versión con 1000RPM.
 
-## Batería:
+## Batería: BETAFPV 300mAh 2S Lipo
+
+Las baterías que hemos escogido son unas baterías típicas de coche radiocontrol. 
+![image](https://user-images.githubusercontent.com/78983070/196432990-27d24d43-9268-4da6-9f75-539c2bdcc2ee.png)
+
+### 2S
+
+2S significa _two shells_. En [este blog] (https://blog.ampow.com/2s-vs-3s-lipo-battery-comparison-between-the-two/) se explica un poco la diferencia entre los tipos de baterías LIPO y sus diferencias. En resumen, una batería 2S tiene dos baterías de 3.7 V conectadas en serie, es decir, 7.4V.
+
+### Miliamperios
+
+La batería tiene 300MaH. Es una capacidad más que razonable para controlar un [Arduino](), [módulo bluetooth]() y los diferentes actuadores. Más tarde realizaremos algunas pruebas para comprobar la duración real de la batería.
+
+### Servomotor: MG996R 360
+
+Hemos elegido un servo MG996R. Estos servos son más grandes y fuertes que los [típicos SG90](https://tienda.bricogeek.com/servomotores/968-micro-servo-miniatura-sg90.html) y nos van a proporcionar más fuerza en las armas de nuestros robots. 
+
+Hemos elegido este servo también porque, al ser un servo utilizado normalmente en las direcciones de los coches radiocontrol, funciona a 7.4V y podemos conectarlo directamente a la batería sin necesidad de regulador de corriente.
+
+![image-removebg-preview (1)](https://user-images.githubusercontent.com/78983070/196433960-3495862c-9493-4700-8300-4af5047a7f8e.png)
+
+
