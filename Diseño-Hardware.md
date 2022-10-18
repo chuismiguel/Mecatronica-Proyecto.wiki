@@ -38,6 +38,10 @@ Hemos elegido este servo también porque, al ser un servo utilizado normalmente 
 
 ![image-removebg-preview (1)](https://user-images.githubusercontent.com/78983070/196433960-3495862c-9493-4700-8300-4af5047a7f8e.png)
 
+# Regulador de corriente: UBEC
+
+# Sensores de contacto KY031
+
 # Controlador: Arduino NANO
 
 # Comunicación: Módulo Bluetooth HC-05
