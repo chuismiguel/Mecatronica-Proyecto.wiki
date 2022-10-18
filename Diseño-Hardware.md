@@ -30,7 +30,7 @@ Las baterías que hemos escogido son unas baterías típicas de coche radiocontr
 
 La batería tiene 300MaH. Es una capacidad más que razonable para controlar un [Arduino](), [módulo bluetooth]() y los diferentes actuadores. Más tarde realizaremos algunas pruebas para comprobar la duración real de la batería.
 
-### Servomotor: MG996R 360
+# Servomotor: MG996R 360
 
 Hemos elegido un servo MG996R. Estos servos son más grandes y fuertes que los [típicos SG90](https://tienda.bricogeek.com/servomotores/968-micro-servo-miniatura-sg90.html) y nos van a proporcionar más fuerza en las armas de nuestros robots. 
 
