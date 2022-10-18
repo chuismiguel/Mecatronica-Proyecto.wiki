@@ -24,7 +24,7 @@ Las baterías que hemos escogido son unas baterías típicas de coche radiocontr
 
 ### 2S
 
-2S significa _two shells_. En [este blog] (https://blog.ampow.com/2s-vs-3s-lipo-battery-comparison-between-the-two/) se explica un poco la diferencia entre los tipos de baterías LIPO y sus diferencias. En resumen, una batería 2S tiene dos baterías de 3.7 V conectadas en serie, es decir, 7.4V.
+2S significa _two shells_. En [este blog](https://blog.ampow.com/2s-vs-3s-lipo-battery-comparison-between-the-two/) se explica un poco la diferencia entre los tipos de baterías LIPO y sus diferencias. En resumen, una batería 2S tiene dos baterías de 3.7 V conectadas en serie, es decir, 7.4V.
 
 ### Miliamperios
 
@@ -37,5 +37,9 @@ Hemos elegido un servo MG996R. Estos servos son más grandes y fuertes que los [
 Hemos elegido este servo también porque, al ser un servo utilizado normalmente en las direcciones de los coches radiocontrol, funciona a 7.4V y podemos conectarlo directamente a la batería sin necesidad de regulador de corriente.
 
 ![image-removebg-preview (1)](https://user-images.githubusercontent.com/78983070/196433960-3495862c-9493-4700-8300-4af5047a7f8e.png)
+
+# Controlador: Arduino NANO
+
+# Comunicación: Módulo Bluetooth HC-05
 
 
