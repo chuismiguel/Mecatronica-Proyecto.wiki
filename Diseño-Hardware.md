@@ -15,7 +15,7 @@ Los motores elegidos para los robots son los GA12-N20. Cada robot llevará 2 mot
 
 ### Par y voltaje elegidos.
 
-De la mano con la [batería](https://github.com/chuismiguel/Mecatronica-Proyecto/wiki/Dise%C3%B1o-Hardware#bater%C3%ADa) que hemos utilizado, hemos elegido la versión de 6V. Para tener un buen par y poder mover el robot a velocidades decentes, hemos elegido la versión con 1000RPM.
+De la mano con la [batería](https://github.com/chuismiguel/Mecatronica-Proyecto/wiki/Dise%C3%B1o-Hardware#bater%C3%ADa-betafpv-300mah-2s-lipo) que hemos utilizado, hemos elegido la versión de 6V. Para tener un buen par y poder mover el robot a velocidades decentes, hemos elegido la versión con 1000RPM.
 
 ## Batería: BETAFPV 300mAh 2S Lipo
 
