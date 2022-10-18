@@ -15,6 +15,6 @@ Los motores elegidos para los robots son los GA12-N20. Cada robot llevará 2 mot
 
 ### Par y voltaje elegidos.
 
-De la mano con la batería que hemos utilizado
+De la mano con la [batería]()que hemos utilizado
 
 ## Batería:
