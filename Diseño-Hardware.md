@@ -28,7 +28,7 @@ Las baterías que hemos escogido son unas baterías típicas de coche radiocontr
 
 ### Miliamperios
 
-La batería tiene 300MaH. Es una capacidad más que razonable para controlar un [Arduino](), [módulo bluetooth]() y los diferentes actuadores. Más tarde realizaremos algunas pruebas para comprobar la duración real de la batería.
+La batería tiene 300MaH. Es una capacidad más que razonable para controlar un [Arduino](https://github.com/chuismiguel/Mecatronica-Proyecto/wiki/Dise%C3%B1o-Hardware#controlador-arduino-nano), [módulo bluetooth](https://github.com/chuismiguel/Mecatronica-Proyecto/wiki/Dise%C3%B1o-Hardware#controlador-arduino-nano) y los diferentes actuadores. Más tarde realizaremos algunas pruebas para comprobar la duración real de la batería.
 
 # Servomotor: MG996R 360
 
