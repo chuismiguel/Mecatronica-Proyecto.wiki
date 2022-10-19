@@ -40,6 +40,17 @@ Hemos elegido este servo también porque, al ser un servo utilizado normalmente 
 
 # Regulador de corriente: UBEC
 
+Nuestra batería proporciona 7.4V, que es ideal para el servo, pero como hemos visto en el [apartado de motores](), ambos funcionan a 6V. El UBEC es un regulador de corriente utilizado en los coches radiocontrol que reduce su corriente de entrada a 5 o 6V, dependiendo de la preferencia del usuario. Nosotros lo pondremos a 6V y lo usaremos para regular la corriente que le llegue al [controlador de motores]()
+
+# Controlador de Motores: L298N
+
+Necesitamos utilizar un controlador de motores para poder comandar las velocidades necesarias a nuestros motores utilizando el [Arduino](https://github.com/chuismiguel/Mecatronica-Proyecto/wiki/Dise%C3%B1o-Hardware#controlador-arduino-nano). Hemos elegido el L298N, bastante común y barato.
+
+![image-removebg-preview (3)](https://user-images.githubusercontent.com/78983070/196653675-4a83c761-1b28-4552-afb7-4ab771816dfe.png)
+
+Una de las ventajas que tiene este controlador de motores es que tiene una salida a 5V, es decir, independientemente de la corriente de entrada que le pasemos (6V), uno de sus pines tendrá una salida a 5V que nos vendrá genial para dar potencia al arduino y al módulo bluetooth.
+
+
 # Sensores de contacto KY031
 
 # Controlador: Arduino NANO
