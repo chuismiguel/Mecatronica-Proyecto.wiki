@@ -40,7 +40,7 @@ Hemos elegido este servo también porque, al ser un servo utilizado normalmente 
 
 # Regulador de corriente: UBEC
 
-Nuestra batería proporciona 7.4V, que es ideal para el servo, pero como hemos visto en el [apartado de motores](), ambos funcionan a 6V. El UBEC es un regulador de corriente utilizado en los coches radiocontrol que reduce su corriente de entrada a 5 o 6V, dependiendo de la preferencia del usuario. Nosotros lo pondremos a 6V y lo usaremos para regular la corriente que le llegue al [controlador de motores]()
+Nuestra batería proporciona 7.4V, que es ideal para el servo, pero como hemos visto en el [apartado de motores](), ambos funcionan a 6V. El UBEC es un regulador de corriente utilizado en los coches radiocontrol que reduce su corriente de entrada a 5 o 6V, dependiendo de la preferencia del usuario. Nosotros lo pondremos a 6V y lo usaremos para regular la corriente que le llegue al [controlador de motores](https://github.com/chuismiguel/Mecatronica-Proyecto/wiki/Dise%C3%B1o-Hardware#motores-ga12-n20)
 
 # Controlador de Motores: L298N
 
