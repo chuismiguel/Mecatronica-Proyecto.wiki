@@ -50,11 +50,20 @@ Necesitamos utilizar un controlador de motores para poder comandar las velocidad
 
 Una de las ventajas que tiene este controlador de motores es que tiene una salida a 5V, es decir, independientemente de la corriente de entrada que le pasemos (6V), uno de sus pines tendrá una salida a 5V que nos vendrá genial para dar potencia al arduino y al módulo bluetooth.
 
-
 # Sensores de contacto KY031
+
+Teníamos que tener alguna manera de detectar los contactos en el robot. Para ello, hemos utilizado los sensores de contacto KY-031. Estos sensores tienen un output analógico en función de la presión que sienten. Los podemos utilizar fácilmente con un Arduino. Veremos más detalle de ellos en el apartado de [software](https://github.com/chuismiguel/Mecatronica-Proyecto/wiki/Dise%C3%B1o-Software).
+
+![image-removebg-preview (4)](https://user-images.githubusercontent.com/78983070/196656084-d083cc77-d11f-4f31-9022-8efcfe135111.png)
 
 # Controlador: Arduino NANO
 
+El controlador utilizado es un Arduino NANO. No deja de ser una placa Arduino UNO con menos capacidad de cómputo y más pequeñita. No necesitamos mucho más para analizar señales bluetooth y comandar unos motores. Lo hemos elegido principalmente por su tamaño para poder integrarlo fácilmente en el robot.
+
+![image-removebg-preview (5)](https://user-images.githubusercontent.com/78983070/196656928-f76788e4-0020-4424-879f-8f30a203d5a0.png)
+
 # Comunicación: Módulo Bluetooth HC-05
+
+Finalmente, utilizaremos el módulo bluetooth HC-05 para poder comunicarnos con las aplicaciones del movil que desarrollaremos para el robot. Veremos más acerca de ellos cuando hablemos del [software](https://github.com/chuismiguel/Mecatronica-Proyecto/wiki/Dise%C3%B1o-Software).
 
 
