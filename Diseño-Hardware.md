@@ -66,4 +66,5 @@ El controlador utilizado es un Arduino NANO. No deja de ser una placa Arduino UN
 
 Finalmente, utilizaremos el módulo bluetooth HC-05 para poder comunicarnos con las aplicaciones del movil que desarrollaremos para el robot. Veremos más acerca de ellos cuando hablemos del [software](https://github.com/chuismiguel/Mecatronica-Proyecto/wiki/Dise%C3%B1o-Software).
 
+![image-removebg-preview (6)](https://user-images.githubusercontent.com/78983070/196659489-6fa98b00-811c-416c-8bd8-bd8f9bd7de2e.png)
 
