@@ -56,4 +56,72 @@ El resultado final impreso, con un motor ajustado a ella, es el siguiente:
 
 ![WhatsApp Image 2022-11-03 at 11 37 19 PM](https://user-images.githubusercontent.com/78983070/199847807-54826e22-e52d-4200-94ae-e45d364de780.jpeg)
 
+## Batería
 
+La batería era una pieza para la que no conseguimos encontrar un modelo coherente, así que decidimos que la mejor idea era diseñar una nosotros mismos que se ajustara a las dimensiones de la batería que compramos. Utilizando los sketches de Freecad, creamos el cubo de las dimensiones adecuadas:
+
+![Screenshot from 2022-11-03 23-41-31](https://user-images.githubusercontent.com/78983070/199848070-dfe72981-1530-4a71-a2f4-bcd4805af54b.png)
+
+Y lo extruimos:
+
+![Screenshot from 2022-11-03 23-41-53](https://user-images.githubusercontent.com/78983070/199848212-06d59483-2ce6-4158-be64-ef4f6caff843.png)
+
+La batería tenía en uno de sus extremos una pequeña protuberancia por la que salen los cables, así que decidimos incluirla en el diseño para que a la hora de construir un soporte dentro del robot podamos sacar los cables para realizar las conexiones eléctricas:
+
+![Screenshot from 2022-11-03 23-43-28](https://user-images.githubusercontent.com/78983070/199848870-66f6848c-8ffa-4793-936c-9926edf4aaa6.png)
+
+Que extruida nos daba el siguiente resultado:
+
+![Screenshot from 2022-11-03 23-43-03](https://user-images.githubusercontent.com/78983070/199848944-04a7d760-ee27-4337-a2e1-b03f92637084.png)
+
+## Soportes para las piezas dentro del cuerpo del robot
+
+Más adelante comentaremos los diseños individuales de los robots, pero como ambos tienen los mismos componentes electrónicos, decidimos diseñar unos soportes para cada pieza y poder distribuirlos a lo largo del cuerpo del robot.
+
+### Soporte Controlador de Motores:
+
+Basándonos siempre en el modelo 3D que conseguimos, creamos un soporte para poder anclar los agujeros M3 de las cuatro esquinas de la placa a una base sólida:
+
+![Screenshot from 2022-11-03 23-46-46](https://user-images.githubusercontent.com/78983070/199849461-b5936609-2139-4b7e-8789-efef1a50f613.png)
+
+Extruyéndolo unos pocos milímetros para poder insertar la tornillería adecuada, queda de la siguiente forma, ya con la pieza encima:
+
+![Screenshot from 2022-11-03 23-47-40](https://user-images.githubusercontent.com/78983070/199849562-c7ae33d7-52be-4cc3-86b1-a61c5d31de5e.png)
+
+![Screenshot from 2022-11-03 23-47-40](https://user-images.githubusercontent.com/78983070/199849803-501a75aa-a3dc-4ee1-9c7b-0bf19347c412.png)
+
+### Soporte Arduino Nano:
+
+El soporte del Arduino es muy similar al del controlador de motores, utilizamos los agujeros (en este caso M2) que tiene la placa para anclarlos al suelo del robot de una manera muy similar:
+
+![Screenshot from 2022-11-03 23-51-08](https://user-images.githubusercontent.com/78983070/199849969-ff4f24f6-2eab-42ec-a50b-792f4e8f45ef.png)
+
+![Screenshot from 2022-11-03 23-51-58](https://user-images.githubusercontent.com/78983070/199850067-fee1851f-0a2a-45ff-aade-1314012e6084.png)
+
+### Huecos para los motores
+
+Los motores son algo más complicados. Necesitan estar correctamente fijos para evitar que, al mover la rueda, se muevan ellos también y molesten el movimiento de nuestro robot. Para ello, cerca a las paredes del robot donde se encuentran las ruedas, hemos decidido cercar el motor con tres paredes. Vamos a ver el ejemplo para el motor izquierdo, pero utilizando la simetría de eje hemos simplemente replicado el sketch en el lado derecho.
+
+Partimos del motor colocado exactamente en la posición que queremos que se mantenga fijo. Primero, levantamos dos paredes que vayan a ras del motor para que lo mantengan sujeto por los lados:
+
+![Screenshot from 2022-11-03 23-57-17](https://user-images.githubusercontent.com/78983070/199850708-0c303ba7-dfbf-4aad-bdc5-f07802b16724.png)
+
+Que extruidas quedan de la siguiente manera:
+
+![Screenshot from 2022-11-03 23-57-45](https://user-images.githubusercontent.com/78983070/199850762-c962bc6e-bd72-4f03-b52a-85425fbb8cff.png)
+
+Hemos conseguido que el motor esté fijo lateralmente, pero aún puede oscilar hacia adelante y hacia atrás una vez tenga la rueda acoplada. Para ello, vamos a levantar una tercera pared en la parte trasera del motor. Con esta pared es importante tener cuidado ya que, si la hacemos de la misma altura que las anteriores, ¡nos será imposible introducir el motor en el hueco! Vamos a realizarla de una altura más baja:
+
+![Screenshot from 2022-11-04 00-00-10](https://user-images.githubusercontent.com/78983070/199851047-62834cdc-1fea-4095-821d-04616adf43c8.png)
+
+![Screenshot from 2022-11-04 00-00-34](https://user-images.githubusercontent.com/78983070/199851088-5d80fc69-0453-4dad-913d-6109272992c5.png)
+
+Para asegurarnos de que el motor entra correctamente en el hueco, vamos a aplanar la arista que justo toca el cuerpo del motor para que al deslizarlo diagonalmente para introducirlo tengamos ese margen que nos permita colocarlo correctamente:
+
+![Screenshot from 2022-11-04 00-01-25](https://user-images.githubusercontent.com/78983070/199851204-20f3edeb-e6df-48b7-9ce9-692c3829ff26.png)
+
+Incluyendo las paredes del robot, el motor queda fijo de la siguiente manera:
+
+![Screenshot from 2022-11-04 00-02-20](https://user-images.githubusercontent.com/78983070/199851292-5b6886fd-7697-4eb5-90d8-508bcda03475.png)
+
+También vemos así su acople correspondiente a la rueda.
