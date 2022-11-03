@@ -86,8 +86,6 @@ Basándonos siempre en el modelo 3D que conseguimos, creamos un soporte para pod
 
 Extruyéndolo unos pocos milímetros para poder insertar la tornillería adecuada, queda de la siguiente forma, ya con la pieza encima:
 
-![Screenshot from 2022-11-03 23-47-40](https://user-images.githubusercontent.com/78983070/199849562-c7ae33d7-52be-4cc3-86b1-a61c5d31de5e.png)
-
 ![Screenshot from 2022-11-03 23-47-40](https://user-images.githubusercontent.com/78983070/199849803-501a75aa-a3dc-4ee1-9c7b-0bf19347c412.png)
 
 ### Soporte Arduino Nano:
