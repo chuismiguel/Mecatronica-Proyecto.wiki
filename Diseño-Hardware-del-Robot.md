@@ -123,3 +123,26 @@ Incluyendo las paredes del robot, el motor queda fijo de la siguiente manera:
 ![Screenshot from 2022-11-04 00-02-20](https://user-images.githubusercontent.com/78983070/199851292-5b6886fd-7697-4eb5-90d8-508bcda03475.png)
 
 También vemos así su acople correspondiente a la rueda.
+
+### Interruptor y hueco
+
+Obviamente el robot tiene que tener una manera de encenderse y apagarse. Usaremos unos interruptores basculantes simples que tenía por casa para controlar esto. Las medidas de este interruptor las hemos encontrado en su ficha de datos en la página donde los compré. Simplemente, realizamos en la pared del robot un sketch con dichas medidas, con algo más de holgura para asegurarnos de que entra correctamente:
+
+![Screenshot from 2022-11-04 00-06-31](https://user-images.githubusercontent.com/78983070/199851763-1a864f24-7183-4220-8d42-9d94e206a0e2.png)
+
+Extruimos dicha pieza y la intersectamos con el cuerpo para crear el agujero:
+
+![Screenshot from 2022-11-04 00-07-15](https://user-images.githubusercontent.com/78983070/199851814-75feb064-8f38-436d-b9ab-422c432a3f5e.png)
+
+Una vez creado, colocamos el modelo que hemos encontrado sobre el agujero para comprobar que el ajuste es correcto:
+
+![Screenshot from 2022-11-04 00-07-56](https://user-images.githubusercontent.com/78983070/199851917-dba6bd75-93bd-4cf6-923a-69490a9e8676.png)
+
+Dando un resultado estéticamente muy satisfactorio:
+
+![Screenshot from 2022-11-04 00-08-23](https://user-images.githubusercontent.com/78983070/199851962-e0aa9100-d337-48a6-8d03-8ad11757da09.png)
+
+
+
+
+
