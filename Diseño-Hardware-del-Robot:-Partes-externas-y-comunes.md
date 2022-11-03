@@ -151,7 +151,7 @@ La idea es introducir el sensor en el pequeño de los dos rectángulos, ya que a
 
 ![Screenshot from 2022-11-04 00-12-39](https://user-images.githubusercontent.com/78983070/199852366-f422ab5a-a01c-47b1-be32-b1b5f5a8e790.png)
 
-### Hueco para la batería:
+### Hueco para la batería
 
 Como la batería es el elemento que más pesa hemos decidido que lo mejor es situarla centrada para que se mantenga el centro de gravedad centrado. Aprovechando dicha posición, el hueco donde vamos a introducir la batería también servirá de soporte a la tapa superior del robot, aportando así más puntos de apoyo a la hora de cerrarlo. Primero, creamos un sketch bordeando la batería de manera similar a lo que hemos hecho con los sensores de contacto, dejando hueco para los cables:
 
