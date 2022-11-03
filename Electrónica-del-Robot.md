@@ -1,10 +1,3 @@
-Como hemos visto en el apartado de preproyecto, nos hemos decidido a hacer dos robots de combate. En esta página veremos el hardware utilizado en los robots:
-
-* Componentes electrónicos
-* Funcionamiento Mecánico
-* Diseño 3D
-
-# Componentes electrónicos del robot
 Vamos a ver los diferentes componentes que hemos utilizado para construir los dos robots. Estos componentes son compartidos por los dos robots para simplificar decisiones de diseño y para maximizar la igualdad a la hora de combatir
 
 ## Motores: GA12-N20
