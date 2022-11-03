@@ -2,8 +2,6 @@ En este apartado de la wiki vamos a cubrir los diferentes apartados y decisiones
 
 * Partes externas utilizadas en el diseño
 * Partes comunes a ambos robots
-* Partes específicas
-* Diseño Mecánico
 
 Comenzemos hablando acerca de las decisiones de diseño que hemos tomado para crear nuestros robots. Debido a la posibilidad de poder trabajar constantemente utilizando una impresora 3D gracias a uno de los miembros del proyecto, hemos decidido que el diseño será impreso en su totalidad. Para ello, deberemos generar una serie de partes que serán comunes a ambos robots, maneras de integrar los componentes electrónicos que hemos visto previamente en el cuerpo del robot e integrar una serie de principios mecánicos para poder crear y manejar las armas.
 
@@ -143,6 +141,25 @@ Dando un resultado estéticamente muy satisfactorio:
 ![Screenshot from 2022-11-04 00-08-23](https://user-images.githubusercontent.com/78983070/199851962-e0aa9100-d337-48a6-8d03-8ad11757da09.png)
 
 
+### Soporte para los sensores de contacto:
 
+Necesitamos también que los sensores de contacto queden fijados al cuerpo del robot. Hablaremos de por qué los hemos diseñado de esta manera cuando veamos el por qué del diseño hardware para conseguir las funcionalidades del robot. Simplemente, hemos tomado las medidas de nuestro sensor y las hemos plasmado en un sketch:
 
+![Screenshot from 2022-11-04 00-11-59](https://user-images.githubusercontent.com/78983070/199852284-479b4368-e33f-4416-8407-6eb46f1d8c7e.png)
+
+La idea es introducir el sensor en el pequeño de los dos rectángulos, ya que al extruir se formará el siguiente hueco:
+
+![Screenshot from 2022-11-04 00-12-39](https://user-images.githubusercontent.com/78983070/199852366-f422ab5a-a01c-47b1-be32-b1b5f5a8e790.png)
+
+### Hueco para la batería:
+
+Como la batería es el elemento que más pesa hemos decidido que lo mejor es situarla centrada para que se mantenga el centro de gravedad centrado. Aprovechando dicha posición, el hueco donde vamos a introducir la batería también servirá de soporte a la tapa superior del robot, aportando así más puntos de apoyo a la hora de cerrarlo. Primero, creamos un sketch bordeando la batería de manera similar a lo que hemos hecho con los sensores de contacto, dejando hueco para los cables:
+
+![Screenshot from 2022-11-04 00-16-52](https://user-images.githubusercontent.com/78983070/199852811-e59565a0-058f-4df4-b208-77b8d3efa53d.png)
+
+Y lo extruimos el mismo tamaño en altura que el tamaño de las paredes del robot:
+
+![Screenshot from 2022-11-04 00-17-27](https://user-images.githubusercontent.com/78983070/199852875-49471386-6a64-4d5f-80f5-e4e97e9ca686.png)
+
+Más adelante veremos su función de apoyo cuando veamos el cuerpo del robot.
 
