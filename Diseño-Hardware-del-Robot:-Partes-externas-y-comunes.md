@@ -86,7 +86,7 @@ Extruyéndolo unos pocos milímetros para poder insertar la tornillería adecuad
 
 ![Screenshot from 2022-11-03 23-47-40](https://user-images.githubusercontent.com/78983070/199849803-501a75aa-a3dc-4ee1-9c7b-0bf19347c412.png)
 
-### Soporte Arduino Nano:
+### Soporte Arduino Nano
 
 El soporte del Arduino es muy similar al del controlador de motores, utilizamos los agujeros (en este caso M2) que tiene la placa para anclarlos al suelo del robot de una manera muy similar:
 
