@@ -4,11 +4,30 @@ En este apartado de la wiki vamos a cubrir los diferentes apartados y decisiones
 * Partes externas utilizadas en el diseño
 * Partes comunes a ambos robots
 
+## Primeros bocetos
+
+Ahora que ya tenemos claro como van a ser nuestros robots de combate es hora de ponerse manos a la obra! así que por un momento dejamos de lado el ingeniero que llevamos dentro e intentamos sacar a relucir nuestra cara más artística para plasmar las ideas que nos van surgiendo en forma de boceto. Nuestra idea no es sacar el diseño final de golpe, lo que buscamos es plasmar mas o menos la línea que va a seguir la estructura principal 
+
+
+Tras una tarde de dibujar y mucho borrar estos son los bocetos que más nos gustaron de todos los que hicimos:
+
+<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot1.png" align="left" height="200" width="200"></a>
+<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot2.png" align="left" height="200" width="200"></a>
+<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot3.png" align="top" height="200" width="200"></a>
+
+
+<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot4.png" align="left" height="200" width="200"></a>
+<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot5.png" align="top" height="200" width="200"></a>
+<a href="url"><img src="https://github.com/chuismiguel/Mecatronica-Proyecto/blob/98ed77605a2f33b0191cbd261f4a29e702115992/bocetos/robot6.png" align="left" height="200" width="200"></a>
+
+De todos los diseños que hicimos, los que más nos gustaron fueron el primer diseño y el tercero. la estructura del cuerpo será mas o menos y variaremos el morro, el robot que va a llevar el morro más angular, representará a scorpion que, por otro lado el robot con el robot redondeado nos encajaba mas con el diseño de sub zer
+
+
 Comenzemos hablando acerca de las decisiones de diseño que hemos tomado para crear nuestros robots. Debido a la posibilidad de poder trabajar constantemente utilizando una impresora 3D gracias a uno de los miembros del proyecto, hemos decidido que el diseño será impreso en su totalidad. Para ello, deberemos generar una serie de partes que serán comunes a ambos robots, maneras de integrar los componentes electrónicos que hemos visto previamente en el cuerpo del robot e integrar una serie de principios mecánicos para poder crear y manejar las armas.
 
 # Partes externas utilizadas en el diseño
 
-Primero vamos a hablar de los modelos que hemos obtenido externamente. Tener un modelo 3D de los motores, controladores, sensores, baterías etcétera que vamos a utilizar es muy importante: Si las medidas son reales, **podemos importarlos en FreeCAD y diseñar sobre ellos**, ya que dichas proporciones se mantendrán a la hora de imprimir la pieza.
+Tenemos un punto te partida, así que lo siguiente será a hablar de los modelos que hemos obtenido externamente. Tener un modelo 3D de los motores, controladores, sensores, baterías etcétera que vamos a utilizar es muy importante: Si las medidas son reales, **podemos importarlos en FreeCAD y diseñar sobre ellos**, ya que dichas proporciones se mantendrán a la hora de imprimir la pieza.
 
 Para obtener estas piezas hemos utilizado [GrabCAD](https://grabcad.com/library), un sitio web que permite buscar modelos en 3D de miles de objetos y descargarlos para importarlos en programas de diseño. Nos hemos centrado en los ficheros **.step**, que son bastante detallados. En las siguientes fotos vemos algunos de los diseños escogidos, aunque se verán mucho mejor cuando veamos las piezas del diseño en particular.
 
