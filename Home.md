@@ -13,9 +13,8 @@ Los battlebots originales suelen tener una manera de hacer daño al robot mucho 
 
 Pero... También queriamos que nuestros robots fuera únicos y tuvieran un toque personal y fue entonces cuando tuvimos un golpe de inspiración y se nos ocurrió basar nuestros robots en los populares personajes del juego Mortal-kombat Scorpion y Sub-zero. Estos dos personajes son archienemigos y estan destinados a luchar a muerte hasta que haya un vencedor, era perfecto para nuestros robots! a partir de aquí decidimos nombrar nuestro proyecto como kombat-bot en referencia al juego y decidimos que uno de los robots representaría a Scorpion y otro a Sub-zero.
 
-![image](https://user-images.githubusercontent.com/78978326/201629644-8aa61e83-f551-41f9-b1d3-7892c6b3fdb5.png)
 
-
+![image](https://user-images.githubusercontent.com/78978326/202865733-1d6da326-f274-4386-b7b1-c06bab97668b.png)
 ## Primeros bocetos
 
 Tenemos claro que queremos crear unos robots de combate, pero ,¿cómo van a ser? ¿Qué forma van a tener? Para empezar a concretar un poco estas cuestiones, dejamos de lado por un momento el ingeniero que llevamos dentro e intentamos sacar a relucir nuestra cara más artística para plasmar las ideas que nos van surgiendo en forma de boceto.
