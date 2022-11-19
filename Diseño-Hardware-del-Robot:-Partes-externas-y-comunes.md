@@ -1,5 +1,6 @@
 En este apartado de la wiki vamos a cubrir los diferentes apartados y decisiones de diseño que hemos tomado para nuestro robot. Hablaremos acerca de:
 
+* Bocetos iniciales
 * Partes externas utilizadas en el diseño
 * Partes comunes a ambos robots
 
